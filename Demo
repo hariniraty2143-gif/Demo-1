@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invitation</title>
+</head>
+<body style="text-align: center; font-family: sans-serif; padding: 50px;">
+    <h1>You're Invited!</h1>
+    <p>Join us for a special celebration.</p>
+    <p><strong>Date:</strong> Coming Soon</p>
+    <p><strong>Location:</strong> Your Venue</p>
+</body>
+</html>
